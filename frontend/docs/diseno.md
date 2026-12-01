@@ -685,7 +685,7 @@ Definida el 2026-10-06 (KAN-40 [FE-09]). Guía completa, archivos y licencias en
 
 ### D17. Web responsive y escritorio
 
-Aprobada por Juan David el 2026-10-07. La web es el producto de ahora (celular, tablet y escritorio); la app nativa llega después. Pantallas de referencia en el lienzo de Kanza: "Inicio con aviso del grillo" (360 px), "Inicio en tablet (768 px)" e "Inicio en escritorio" (1440 px, claro y oscuro).
+Aprobada por Juan David el 2026-10-07. La web es el producto de ahora (celular, tablet y escritorio); la app nativa llega después. Pantallas de referencia en el lienzo de Kanza (página Inicio): "Inicio con aviso del grillo" (`K-Inicio`, 360 px), "Inicio en tablet (768 px)" (`K-Tablet`) e "Inicio (dashboard)" (`K-V2-AB-Inicio`, 1440 px, claro y oscuro), que con [Escritorio v2](#escritorio-v2-2026-10-21) reemplazó al "Inicio en escritorio" original.
 
 > **Vigente desde el 2026-10-21:** desde 1024 px manda [Escritorio v2](#escritorio-v2-2026-10-21) (barra ancha con nombres, avatar en la barra, tarjetas sólidas y panel lateral). FE-15 (KAN-69) ya lo implementó: la barra lateral, el avatar y el `Toaster` son los de Escritorio v2. Las viñetas de abajo que dicen otra cosa (barra de íconos de 76 px, globos, avatar en el encabezado desde 1024 px) quedan marcadas como «historia de KAN-41» y no valen; bajo 1024 px todo sigue vigente. Las tarjetas sólidas `surface` de escritorio las usa cada pantalla con su tarea; el token y `Card variant="tile"` existen desde KAN-91.
 
